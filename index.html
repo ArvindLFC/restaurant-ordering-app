@@ -1,0 +1,65 @@
+<html>
+    <head>
+       <link rel="stylesheet" href="index.css">
+       
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+       
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Smythe&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <div class="header-inner">
+                <h1>Arvind's Diner</hi>
+                <h2>The best burgers and pizzas in town!</h2>    
+            </div>
+            </header>
+        <main>
+            <section>
+                <div id="menu"><div>
+            </section>
+            <section class="order-section hidden" id="order-section">
+                <h3 class="order-title">Your Order</h3>
+                <div class="order" id="order"></div>
+                <hr>
+                <div class="total-price-container" id="total-price-container">
+                    <p class-"total-price-title" id="total-price-title">Total Price: </p>
+                    <p class="total-price" id="total-price">$<span class="total-price-show" id="total-price-show"></span></p>
+                </div>
+                <button class="complete-order-btn" id="complete-order-btn">Complete Order</button>
+            </section>
+                <form class="user-form hidden" id="user-form">
+                    <p class="form-modal-title">Enter Card Details</p>
+                    <input 
+                    type="name"
+                    id="userName"
+                    name="userName"
+                    placeholder="Enter your name"
+                    required
+                    >
+                    <input
+                    type="number"
+                    id="cardNumber"
+                    name="cardNumber"
+                    placeholder="Enter card number"
+                    minlength="16"
+                    maxlength="19"
+                    required
+                    >
+                    <input
+                    type="number"
+                    id="cvvNumber"
+                    name="cvvNumber"
+                    placeholder="Enter CVV"
+                    minlength="3"
+                    maxlength="3"
+                    required
+                    >
+                    <button type="submit" class="pay-btn" id="pay-btn">Pay</button>
+                </form>
+                <div class="order-summary" id="order-summary"></div>  
+        </main>
+	<script src="index.js" type="module"></script>
+    </body>
+</html>
+

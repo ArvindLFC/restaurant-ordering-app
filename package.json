@@ -1,0 +1,14 @@
+{
+  "name": "Scrim-s0rc7hlrmc",
+  "description": "https://scrimba.com/s0rc7hlrmc/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
